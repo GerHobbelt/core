@@ -302,7 +302,7 @@
       S
    $COMPLIANCE$
       This function is CA-Cl*pper compliant with one exception:
-      If the <xOrder> paramter is not specified or <xOrder> is 0, the current
+      If the <xOrder> parameter is not specified or <xOrder> is 0, the current
       active order is used.
    $PLATFORMS$
       All
@@ -349,7 +349,7 @@
       S
    $COMPLIANCE$
       This function is CA-Cl*pper compliant with one exception:
-      If the <xOrder> paramter is not specified or <xOrder> is 0, the current
+      If the <xOrder> parameter is not specified or <xOrder> is 0, the current
       active order is used.
    $PLATFORMS$
       All

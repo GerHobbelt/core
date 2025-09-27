@@ -4875,7 +4875,7 @@
   * src/rtl/filebufd.c
   * src/rtl/iousr.c
   * contrib/hbmemio/memio.c
-    ; cleaned name of hb_fileCopy() paramter
+    ; cleaned name of hb_fileCopy() parameter
 
   * include/hbapifs.h
   * src/rtl/filebuf.c
@@ -9153,7 +9153,7 @@
   * contrib/rddads/adsfunc.c
     * synced with Viktor's branch
       (formatting, macros instead of constant values, protection against
-      wrong paramters, use *EVALITEM macros, use HB_ERR_ARGS_BASEPARAMS, ...)
+      wrong parameters, use *EVALITEM macros, use HB_ERR_ARGS_BASEPARAMS, ...)
 
   * contrib/hbsqlit3/core.c
   * contrib/hbsqlit3/hbsqlit3.hbx
@@ -14321,7 +14321,7 @@
       different forms, depending on used platform, shell and parameter type,
       i.e. parameters are passed as set of separated arguments:
          -cflag=`config-tool1`
-      or paramters are passed as single argument:
+      or parameters are passed as single argument:
          -cflag="`config-tool2`"
       or parameters are passed in file which name shows config-tool3:
          -cflag="@`config-tool3`"
@@ -81514,7 +81514,7 @@
 
   * harbour/source/rtl/hbcomhb.c
     ! fixed typo in hb_comSend()
-    ! fixed hb_storni() paramter order bugs
+    ! fixed hb_storni() parameter order bugs
 
 2010-06-10 18:00 UTC+0200 Przemyslaw Czerpak (druzus/at/priv.onet.pl)
   * harbour/include/hbclass.ch
@@ -93565,7 +93565,7 @@
 
 2010-02-25 14:32 UTC+0100 Przemyslaw Czerpak (druzus/at/priv.onet.pl)
   * harbour/contrib/hbxpp/tthreadx.prg
-    + added paramter validation in THREAD:setInterval() and
+    + added parameter validation in THREAD:setInterval() and
       THREAD:setStartTime()
     + added support for THREAD:startTime
     * updated TODO notes
@@ -119689,12 +119689,12 @@
       deserialization operations
     + added two new public C functions: hb_itemSerializeCP() and
       hb_itemDeserializeCP()
-    + added new optional paramters <cCdpIN> and <cCdpOUT> to HB_SERIALIZE()
+    + added new optional parameters <cCdpIN> and <cCdpOUT> to HB_SERIALIZE()
       function:
          HB_SERIALIZE( <xValue>, [<lNumSize>], [<cCdpIN>], [<cCdpOUT>] )
                -> <cSerialized>
       By default VM CP is used.
-    + added new optional paramters <cCdpIN> and <cCdpOUT> to HB_DESERIALIZE()
+    + added new optional parameters <cCdpIN> and <cCdpOUT> to HB_DESERIALIZE()
       function:
          HB_DESERIALIZE( <cSerialized>, [<cCdpIN>], [<cCdpOUT>] ) -> <xValue>
       By default VM CP is used.
@@ -206625,7 +206625,7 @@
          ? "Exacuting:", funcSym:name
          funcSym:exec( param1, param2, ... )
     * changed __CLASSNAME() to be Clipper compatible
-    * changed __CLSINST()/__CLASSINSTANCE() now accepts as third paramter
+    * changed __CLSINST()/__CLASSINSTANCE() now accepts as third parameter
       function name - Clipper compatible
     ! fixed GPF trap in __OBJGETCLSNAME() when executed with wrong parameter
     * some other fixes and small speed improvement
@@ -232375,7 +232375,7 @@ NOTE! some modules still use a direct access to the eval stack
 
 2000-11-30 07:50 UTC-0800 Ron Pinkas <ron@profit-master.com>
    * source/pp/pptable.c
-     - Removed #ifdef SIMPLEX recently added by Ryszard, SimpLex was using same 5 paramters as Cliiper.
+     - Removed #ifdef SIMPLEX recently added by Ryszard, SimpLex was using same 5 parameters as Cliiper.
 
 2000-11-30 16:00 UTC+0100 Ryszard Glab <rglab@imid.med.pl>
 
@@ -234046,7 +234046,7 @@ tion/deletion
      + Added support for new _HB_CLASS and _HB_MEMBER alternate class declaration syntax.
 
    * source/compiler/harbour.y
-     ! Improved definition of formal and optional paramter lists.
+     ! Improved definition of formal and optional parameter lists.
      + Added support for alternate class declaration syntax:
        _HB_CLASS ClassName
        _HB_MEMBER { [AS ...] Var1, VarN }
@@ -239815,13 +239815,13 @@ The follow is mission from previus session
       * Modified all HB_EXPR_PCODE?( hb_compGenPCode1 ,...) to HB_EXPR_GENPCODE?( ... ) to diferntiate between the
         calls top GenPCode?() and the other calls using this macro, since the GenPCode?() now uses additional parameter:
         BOOL bAffectStack
-      * Modified all the GenPCode?() to pass additional required paramter.
+      * Modified all the GenPCode?() to pass additional required parameter.
 
     * harbour/include/hbexprc.c
       * Modified all HB_EXPR_PCODE?( hb_compGenPCode1 ,...) to HB_EXPR_GENPCODE?( ... ) to diferntiate between the
         calls top GenPCode?() and the other calls using this macro, since the GenPCode?() now uses additional parameter:
         BOOL bAffectStack
-      * Modified all the GenPCode?() to pass additional required paramter.
+      * Modified all the GenPCode?() to pass additional required parameter.
 
     * harbour/include/hbexprop.h
       + Added macros:
@@ -239855,12 +239855,12 @@ The follow is mission from previus session
        *** I think this is redundant but I went by exisitng declarations !!! Ryszard Please Check !!!
 
     * harbour/source/compiler/harbour.c
-      * Modified GenPCode2-N() to require additional paramter.
+      * Modified GenPCode2-N() to require additional parameter.
       * Modified GenPCode2-N() to call StrongType() if needed.
-      * Modified all the GenPCode?() calls to pass additional required paramter.
+      * Modified all the GenPCode?() calls to pass additional required parameter.
 
     * harbour/source/compiler/harbour.y
-      * Modified all the GenPCode?() to pass additional required paramter.
+      * Modified all the GenPCode?() to pass additional required parameter.
 
     * harbour/source/compiler/hbgenerr.c
        * Modified Memory Errors to indicate the requested size.
@@ -239871,9 +239871,9 @@ The follow is mission from previus session
       approch guarntee 100% accuracy once we fine tune the calculations of the Compile Time Stack to be identical to the R/T Stack.
 
     * harbour/source/vm/macro.c
-      * Modified GenPCode2-N() to require additional paramter.
+      * Modified GenPCode2-N() to require additional parameter.
       * Modified GenPCode2-N() to call StrongType() if needed.
-      * Modified all the GenPCode?() calls to pass additional required paramter.
+      * Modified all the GenPCode?() calls to pass additional required parameter.
 
     * harbour/tests/testwarn.prg
       + Added code to demonstrate more warnings.
