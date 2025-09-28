@@ -7,6 +7,29 @@
    Entries may not always be in chronological/commit order.
    See license at the end of file. */
 
+2025-09-16 13:16 UTC+0200 Przemyslaw Czerpak (druzus/at/poczta.onet.pl)
+  * contrib/hbcurl/core.c
+    ! pacified warning
+
+2025-09-10 09:08 UTC+0200 Przemyslaw Czerpak (druzus/at/poczta.onet.pl)
+  * contrib/hbbmp/core.c
+    ! pacified BCC warnings
+
+2025-09-09 19:55 UTC+0200 Przemyslaw Czerpak (druzus/at/poczta.onet.pl)
+  * contrib/hbbmp/core.c
+    ! pacified BCC warnings
+
+  * src/vm/macro.c
+    * minor modification to test if it can pacify false warning in recent GCC
+
+2025-09-09 18:58 UTC+0200 Przemyslaw Czerpak (druzus/at/poczta.onet.pl)
+  * src/3rd/png/pngrutil.c
+    ! moved PNG_UNUSED() before return statement to avoid BCC W8070 Warning
+
+  * src/3rd/png/png.diff
+    ! rediffed with
+         hbmk2 ../../../bin/3rdpatch.hb -rediff
+
 2025-09-09 18:13 UTC+0200 Przemyslaw Czerpak (druzus/at/poczta.onet.pl)
   * src/3rd/zlib/Makefile
   * src/3rd/zlib/README
