@@ -34,7 +34,7 @@ jobs:
           install: >
             mingw-w64-x86_64-gcc
             mingw-w64-x86_64-make
-            mingw-w64-x86_64-p7zip
+            mingw-w64-x86_64-7zip
             mingw-w64-x86_64-curl
             mingw-w64-x86_64-openssl
 
@@ -52,7 +52,8 @@ jobs:
           export HBMK_WITH_SQLITE3=local
           export HB_COMPILER=mingw64
           export HB_CPU=x86_64
-          mingw32-make.exe -j2 clean install HB_BUILD_CONTRIBS=no
+          # Sequential install avoids parallel install races (libhbzlib.a, macroy.h)
+          mingw32-make.exe -j1 clean install HB_BUILD_CONTRIBS=no
           mingw32-make.exe -j2 -C contrib
 
       - name: Run tests
